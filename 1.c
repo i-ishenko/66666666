@@ -5,7 +5,7 @@ void main()
 {
 	SetConsoleCP(1251);
 	SetConsoleOutputCP(65001);
-	float h = 12.0;
+	float h = 100;
 	float g = 9.8;
 	float t = sqrt(2 * h / g);
 	printf("Предмет падает с высоты %f метров\n", h);
